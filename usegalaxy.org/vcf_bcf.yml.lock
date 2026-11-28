@@ -29,6 +29,7 @@ tools:
   owner: devteam
   revisions:
   - 166c4f50525f
+  - 2116f9563368
   - 6f6bf10618d7
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -53,6 +54,7 @@ tools:
   revisions:
   - 17096387c0e6
   - d226a7327946
+  - e87a701d9452
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfleftalign
@@ -158,6 +160,7 @@ tools:
   revisions:
   - 57a16b310fe8
   - a8a4f94aa321
+  - ae033778a61c
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfaddinfo
@@ -285,6 +288,7 @@ tools:
   - 1d1762860d7e
   - 23680a42e149
   - 2a7d7ee53975
+  - 45076ee0438a
   - 59fa8742285e
   - 98d5499ead46
   - abc3ced31cd1
@@ -349,12 +353,14 @@ tools:
   - 57f36434474f
   - 63aabc920911
   - 9ece72700ca9
+  - 9f504b8ef13e
   - d7d1663559e9
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_plugin_fill_tags
   owner: iuc
   revisions:
+  - 126441030fe2
   - 1fd34b10d28e
   - 444e6a756c35
   - 450a265f92e8
@@ -613,6 +619,7 @@ tools:
   revisions:
   - 26b8544f015e
   - '365325116147'
+  - 63f55d6d027d
   - 68fec03a63b7
   - 7fe09ad6a939
   - c43399f161f4
