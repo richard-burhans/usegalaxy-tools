@@ -179,6 +179,7 @@ tools:
   owner: galaxyp
   revisions:
   - c32806a80862
+  - cdf811f441dd
   tool_panel_section_id: proteomics
   tool_panel_section_label: Proteomics
 - name: pepquery2_show_sets

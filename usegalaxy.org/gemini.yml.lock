@@ -41,6 +41,7 @@ tools:
   owner: iuc
   revisions:
   - f745f54638e5
+  - fc09b92de85f
   tool_panel_section_id: gemini
   tool_panel_section_label: Gemini
 - name: gemini_burden

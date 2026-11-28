@@ -28,6 +28,7 @@ tools:
   revisions:
   - 12e856482d26
   - 1f9f30aed284
+  - 4b31a92bca93
   - bdb4a58a2025
   - d531f28e8266
   - dd4546e98188
@@ -120,11 +121,13 @@ tools:
   - 8bca555fbcaf
   - ae1468c3e1fa
   - af2b5be87d4f
+  - b0c939ffedb0
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
 - name: mothur_summary_tax
   owner: iuc
   revisions:
+  - 52e28d1e8375
   - 5eb0f670aa35
   - a7e1d78c70f5
   - c07510858fb0
@@ -148,6 +151,7 @@ tools:
   - 545234c1d925
   - 74c8ebee088c
   - 81df36f90a1b
+  - 82a88fa71aff
   - 8c18ced5e8c3
   tool_panel_section_id: mothur
   tool_panel_section_label: Mothur
@@ -288,6 +292,7 @@ tools:
   - 2fa446f85b18
   - 5097ac2cbfc3
   - 9480bbc368c0
+  - 94b068f7352c
   - d38f2ac5db71
   - eec15ff2d3c9
   tool_panel_section_id: mothur
@@ -674,6 +679,7 @@ tools:
   owner: iuc
   revisions:
   - 3612e382d294
+  - 4f2f45acb7da
   - 9b600578c108
   - dd84878a5f99
   - ea1a32c7927e
@@ -684,6 +690,7 @@ tools:
   revisions:
   - 0c9eb32683bf
   - 1c8906cc1ddd
+  - 523de3cdec7e
   - 6e895dd848e8
   - c2d81e2bf502
   - e643cc6c39cb
@@ -755,6 +762,7 @@ tools:
   - 414307889d75
   - 67faa6dacbae
   - 75b80a4fa86d
+  - 7ba25d8c5aca
   - ea2e9c5e62b9
   - f8bf3dd4db47
   tool_panel_section_id: mothur
@@ -782,6 +790,7 @@ tools:
   owner: iuc
   revisions:
   - 1593a3542944
+  - 47502b14e7b7
   - 6b3130958acc
   - 7756edb68ddc
   - b07e7be6326a
@@ -1055,6 +1064,7 @@ tools:
   revisions:
   - 7f212a2a4a3b
   - a52aa1bdc760
+  - a9eb55ac5f24
   - acfb60d5d435
   - c9d3eed082fc
   - d3b196069f6f
@@ -1175,6 +1185,7 @@ tools:
   revisions:
   - 0cc35c0a3d05
   - 0fde524609b1
+  - 142b6c078e09
   - 753321ddded9
   - a899cc1416bc
   - ab328c924a02

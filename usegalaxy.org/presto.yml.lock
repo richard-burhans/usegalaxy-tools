@@ -29,6 +29,7 @@ tools:
   - 1f3ae16f3655
   - 620f3b0a1430
   - 824d24bfe8dd
+  - db92214b1699
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
 - name: presto_parselog
@@ -79,6 +80,7 @@ tools:
 - name: presto_collapseseq
   owner: iuc
   revisions:
+  - 1d2b0f9dac7b
   - 3364fd7073ca
   - 852e7ca7f7de
   - c60bd515e46d
@@ -89,6 +91,7 @@ tools:
   owner: iuc
   revisions:
   - 1844a3d2c887
+  - 4f6301ed65b7
   - 5b059629cce0
   - 7c7df98db5a9
   - ef31bdd0c9ed
