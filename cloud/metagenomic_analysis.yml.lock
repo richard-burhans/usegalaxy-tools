@@ -29,6 +29,7 @@ tools:
 - name: recentrifuge
   owner: iuc
   revisions:
+  - 2ef21eba2d01
   - 613ee22af97c
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -132,6 +133,7 @@ tools:
 - name: checkm_lineage_wf
   owner: iuc
   revisions:
+  - 504a555b2bfb
   - 8345d273ba82
   - c3735bcc9cb8
   - dcbbec865b86
@@ -183,6 +185,7 @@ tools:
 - name: dada2_plotqualityprofile
   owner: iuc
   revisions:
+  - 1b969ca2ef94
   - 4e469b758915
   - 51971db051ba
   - a204f3983d22
@@ -193,6 +196,7 @@ tools:
   owner: iuc
   revisions:
   - 00e0347751b1
+  - 23b2d398b1af
   - 81fc1ff02788
   - e8768ddeba32
   tool_panel_section_id: metagenomic_analysis
@@ -202,6 +206,7 @@ tools:
   revisions:
   - 68129ce1c59b
   - a14a18a47c36
+  - d1a003b4d2e2
   - dd6572434618
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -211,6 +216,7 @@ tools:
   - 47198090501e
   - 89d11e95a9b1
   - b35a5e8ff0fe
+  - e510329b16f0
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: dada2_mergepairs
@@ -226,6 +232,7 @@ tools:
   revisions:
   - 0b1ce4edabc7
   - 88677f452aea
+  - d37ad8920437
   - ebd632e95aae
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -233,6 +240,7 @@ tools:
   owner: iuc
   revisions:
   - 4efeb75704c8
+  - 6a8ed6e9caa3
   - 6bd7c48ff6ed
   - efe26de231ec
   tool_panel_section_id: metagenomic_analysis
@@ -268,6 +276,7 @@ tools:
 - name: mash_dist
   owner: iuc
   revisions:
+  - 1189da6f9123
   - c932095af671
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
@@ -281,12 +290,14 @@ tools:
   owner: iuc
   revisions:
   - 28d740f2c0b0
+  - 66919d81c4d1
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: sylph_profile
   owner: bgruening
   revisions:
   - 6c1ac7640090
+  - 6d7b96dcbdab
   tool_panel_section_id: metagenomic_analysis
   tool_panel_section_label: Metagenomic Analysis
 - name: gtdb_to_taxdump
@@ -328,6 +339,7 @@ tools:
 - name: kegg_pathways_completeness
   owner: iuc
   revisions:
+  - 76ad4572eea4
   - 78990897aa94
   - 9933e2f91584
   tool_panel_section_id: metagenomic_analysis

@@ -54,6 +54,7 @@ tools:
   - 55e35e9203cf
   - 923dcc644832
   - 93dd15e13e6a
+  - a82bed364e1a
   - d0a337ddf062
   - d330b3082107
   - d9ae58b926fc
@@ -68,6 +69,7 @@ tools:
   - 707023fa62fe
   - 83609ef746e9
   - 8b9bf8b5157a
+  - ba87dc6946a1
   - cfaf5a405371
   - d99a178d1ab5
   - e1c3c2f2a834
@@ -78,6 +80,7 @@ tools:
   owner: iuc
   revisions:
   - 3d748954434b
+  - 4f52a1835164
   - 7e8c677a7b71
   - 9bd945a03d7b
   - 9ef202055d5c
@@ -127,6 +130,7 @@ tools:
   owner: iuc
   revisions:
   - 2c1200fba922
+  - 2ee6ff4d70fc
   - a9caad671439
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -195,6 +199,7 @@ tools:
   - a6821f856a1e
   - c8434a623268
   - df8e4e54d367
+  - fb7906aa5791
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
 - name: alevin
@@ -203,6 +208,7 @@ tools:
   - 04b494623f8e
   - '528052085629'
   - b0fe3e482cb7
+  - b3aea985597c
   - c9944a2600f1
   - e4c01dcece8b
   tool_panel_section_id: single_cell
@@ -265,6 +271,7 @@ tools:
   owner: iuc
   revisions:
   - 46fc6751d746
+  - 7022861faab0
   - c99ba278dfa9
   tool_panel_section_id: single_cell
   tool_panel_section_label: Single-cell
@@ -273,6 +280,7 @@ tools:
   revisions:
   - 38db3fef7aad
   - 49ce1315722c
+  - 635795e8e2d4
   - 795751257d82
   - 8983e7a04ba7
   - a84a73471be7
@@ -283,6 +291,7 @@ tools:
 - name: scanpy_filter
   owner: iuc
   revisions:
+  - 28fca3c7f00d
   - 2e6029e47eb5
   - 5813f9920877
   - 5b3c1679d29b
