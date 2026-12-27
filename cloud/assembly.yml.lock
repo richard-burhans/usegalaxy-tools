@@ -139,6 +139,7 @@ tools:
   - 1c2ebb81a211
   - 36ce83a739f2
   - 408ece2e4647
+  - 61ac10a8d54b
   - 8e422c873d02
   - 936a1edffce8
   tool_panel_section_id: assembly
@@ -173,6 +174,7 @@ tools:
   owner: iuc
   revisions:
   - 3d1d241ceff2
+  - b507ad3fe6ce
   tool_panel_section_id: assembly
   tool_panel_section_label: Assembly
 - name: shovill
